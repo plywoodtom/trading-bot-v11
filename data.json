@@ -733,7 +733,7 @@
         "avgEntry": 7.25,
         "costBasis": 7.25,
         "current": 5.57,
-        "currentPrice": 4.03,
+        "currentPrice": 3.83,
         "marketValue": 194.95,
         "overallPnl": -58.8,
         "overallPct": -23.17,
@@ -1131,6 +1131,10 @@
       {
         "date": "2026-12-07",
         "equity": 141.05
+      },
+      {
+        "date": "2026-12-08",
+        "equity": 134.05
       }
     ]
   },
@@ -1921,6 +1925,10 @@
       },
       {
         "date": "2026-12-07",
+        "equity": 97100.14
+      },
+      {
+        "date": "2026-12-08",
         "equity": 97100.14
       }
     ]
@@ -3484,9 +3492,9 @@
         "entry_date": "2026-06-22",
         "entry_price": 82.9067,
         "qty": 10.0,
-        "current": 74.73,
-        "unreal": -81.77,
-        "unreal_pct": -9.86
+        "current": 74.475,
+        "unreal": -84.32,
+        "unreal_pct": -10.17
       },
       {
         "system": "Manual",
@@ -3495,9 +3503,9 @@
         "entry_date": "2026-06-24",
         "entry_price": 4.3,
         "qty": 100.0,
-        "current": 1.29,
-        "unreal": -301.0,
-        "unreal_pct": -70.0
+        "current": 1.28,
+        "unreal": -302.0,
+        "unreal_pct": -70.23
       },
       {
         "system": "Manual",
@@ -3506,9 +3514,9 @@
         "entry_date": "2026-10-08",
         "entry_price": 2.5377,
         "qty": 100.0,
-        "current": 1.29,
-        "unreal": -124.77,
-        "unreal_pct": -49.17
+        "current": 1.28,
+        "unreal": -125.77,
+        "unreal_pct": -49.56
       },
       {
         "system": "Manual",
@@ -3517,9 +3525,9 @@
         "entry_date": "2026-10-21",
         "entry_price": 1.975,
         "qty": 50.0,
-        "current": 1.29,
-        "unreal": -34.25,
-        "unreal_pct": -34.68
+        "current": 1.28,
+        "unreal": -34.75,
+        "unreal_pct": -35.19
       },
       {
         "system": "Manual",
@@ -3528,9 +3536,9 @@
         "entry_date": "2026-10-21",
         "entry_price": 1.975,
         "qty": 50.0,
-        "current": 1.29,
-        "unreal": -34.25,
-        "unreal_pct": -34.68
+        "current": 1.28,
+        "unreal": -34.75,
+        "unreal_pct": -35.19
       },
       {
         "system": "Manual",
@@ -3539,9 +3547,9 @@
         "entry_date": "2026-12-04",
         "entry_price": 1.3778,
         "qty": 100.0,
-        "current": 1.29,
-        "unreal": -8.78,
-        "unreal_pct": -6.37
+        "current": 1.28,
+        "unreal": -9.78,
+        "unreal_pct": -7.1
       },
       {
         "system": "Manual",
@@ -3550,9 +3558,9 @@
         "entry_date": "2026-06-24",
         "entry_price": 7.85,
         "qty": 19.0,
-        "current": 4.01,
-        "unreal": -72.96,
-        "unreal_pct": -48.92
+        "current": 3.825,
+        "unreal": -76.47,
+        "unreal_pct": -51.27
       },
       {
         "system": "Manual",
@@ -3561,9 +3569,9 @@
         "entry_date": "2026-06-24",
         "entry_price": 7.85,
         "qty": 6.0,
-        "current": 4.01,
-        "unreal": -23.04,
-        "unreal_pct": -48.92
+        "current": 3.825,
+        "unreal": -24.15,
+        "unreal_pct": -51.27
       },
       {
         "system": "Manual",
@@ -3572,9 +3580,9 @@
         "entry_date": "2026-09-16",
         "entry_price": 4.75,
         "qty": 100.0,
-        "current": 4.01,
-        "unreal": -74.0,
-        "unreal_pct": -15.58
+        "current": 3.825,
+        "unreal": -92.5,
+        "unreal_pct": -19.47
       },
       {
         "system": "Manual",
@@ -3583,9 +3591,9 @@
         "entry_date": "2026-10-02",
         "entry_price": 4.1698,
         "qty": 40.0,
-        "current": 4.01,
-        "unreal": -6.39,
-        "unreal_pct": -3.83
+        "current": 3.825,
+        "unreal": -13.79,
+        "unreal_pct": -8.27
       },
       {
         "system": "Manual",
@@ -3594,9 +3602,9 @@
         "entry_date": "2026-10-13",
         "entry_price": 3.685,
         "qty": 100.0,
-        "current": 4.01,
-        "unreal": 32.5,
-        "unreal_pct": 8.82
+        "current": 3.825,
+        "unreal": 14.0,
+        "unreal_pct": 3.8
       },
       {
         "system": "Manual",
@@ -3605,9 +3613,9 @@
         "entry_date": "2026-06-30",
         "entry_price": 13.9078,
         "qty": 100.0,
-        "current": 12.045,
-        "unreal": -186.28,
-        "unreal_pct": -13.39
+        "current": 11.795,
+        "unreal": -211.28,
+        "unreal_pct": -15.19
       },
       {
         "system": "Manual",
@@ -3616,9 +3624,9 @@
         "entry_date": "2026-09-25",
         "entry_price": 0.35,
         "qty": 1.0,
-        "current": 0.17,
-        "unreal": 18.0,
-        "unreal_pct": 51.43
+        "current": 0.13,
+        "unreal": 22.0,
+        "unreal_pct": 62.86
       },
       {
         "system": "Manual",
@@ -3627,9 +3635,9 @@
         "entry_date": "2026-11-25",
         "entry_price": 0.3,
         "qty": 1.0,
-        "current": 0.23,
-        "unreal": 7.0,
-        "unreal_pct": 23.33
+        "current": 0.145,
+        "unreal": 15.5,
+        "unreal_pct": 51.67
       }
     ],
     "totals": {
@@ -3640,12 +3648,12 @@
       "realized_pnl": -1323.97,
       "avg_pct": -0.25,
       "open_count": 14,
-      "unrealized_pnl": -889.99,
-      "net_pnl": -2213.96,
+      "unrealized_pnl": -958.06,
+      "net_pnl": -2282.03,
       "excluded_pnl": -2429.0,
       "excluded_count": 3,
       "excluded_note": "CRM April 0DTE calls \u2014 the retired/abandoned 0DTE strategy",
-      "net_incl_excluded": -4642.96
+      "net_incl_excluded": -4711.03
     },
     "excluded": [
       {
@@ -3694,18 +3702,18 @@
       "symbol": "UNCY",
       "qty": 35,
       "cost": 7.25,
-      "current": 4.01,
-      "unreal": -113.4,
-      "unreal_pct": -44.69,
+      "current": 3.825,
+      "unreal": -119.88,
+      "unreal_pct": -47.24,
       "note": "FDA/biotech bet - holding for approval re-rate"
     },
     {
       "symbol": "NXB",
       "qty": 3,
       "cost": 2.24,
-      "current": 1.2,
-      "unreal": -3.12,
-      "unreal_pct": -46.43,
+      "current": 1.15,
+      "unreal": -3.27,
+      "unreal_pct": -48.66,
       "note": "MarineMax partnership flyer (bubble-gum money)"
     }
   ],
