@@ -733,7 +733,7 @@
         "avgEntry": 7.25,
         "costBasis": 7.25,
         "current": 5.57,
-        "currentPrice": 4.36,
+        "currentPrice": 4.42,
         "marketValue": 194.95,
         "overallPnl": -58.8,
         "overallPct": -23.17,
@@ -1167,6 +1167,10 @@
       {
         "date": "2026-12-22",
         "equity": 152.6
+      },
+      {
+        "date": "2026-12-23",
+        "equity": 154.7
       }
     ]
   },
@@ -2002,10 +2006,59 @@
       {
         "date": "2026-12-22",
         "equity": 97100.14
+      },
+      {
+        "date": "2026-12-23",
+        "equity": 97100.14
       }
     ]
   },
   "allTrades": [
+    {
+      "date": "2026-12-23 15:18:16",
+      "system": "Manual",
+      "symbol": "UNCY",
+      "side": "sell",
+      "qty": "100",
+      "price": "4.3565",
+      "order_id": "91b1d352"
+    },
+    {
+      "date": "2026-12-23 15:17:59",
+      "system": "Manual",
+      "symbol": "F",
+      "side": "sell",
+      "qty": "100",
+      "price": "12.6133",
+      "order_id": "f67d369e"
+    },
+    {
+      "date": "2026-12-23 15:17:32",
+      "system": "Manual",
+      "symbol": "UNCY270219C00010000",
+      "side": "buy",
+      "qty": "1",
+      "price": "0.11",
+      "order_id": "da1a3a48"
+    },
+    {
+      "date": "2026-12-23 15:17:15",
+      "system": "Manual",
+      "symbol": "F270115C00013000",
+      "side": "buy",
+      "qty": "1",
+      "price": "0.26",
+      "order_id": "671fabd1"
+    },
+    {
+      "date": "2026-12-23 15:14:48",
+      "system": "Manual",
+      "symbol": "UNCY",
+      "side": "sell",
+      "qty": "165",
+      "price": "4.3544",
+      "order_id": "5670f5e3"
+    },
     {
       "date": "2026-12-04 18:30:26",
       "system": "Manual",
@@ -2983,6 +3036,110 @@
     "closed": [
       {
         "system": "Manual",
+        "symbol": "UNCY",
+        "dir": "long",
+        "entry_date": "2026-06-24",
+        "entry_price": 7.85,
+        "exit_date": "2026-12-23",
+        "exit_price": 4.3544,
+        "qty": 19.0,
+        "pnl": -66.42,
+        "pct": -44.53,
+        "trigger": "FDA / biotech catalyst bet"
+      },
+      {
+        "system": "Manual",
+        "symbol": "UNCY",
+        "dir": "long",
+        "entry_date": "2026-06-24",
+        "entry_price": 7.85,
+        "exit_date": "2026-12-23",
+        "exit_price": 4.3544,
+        "qty": 6.0,
+        "pnl": -20.97,
+        "pct": -44.53,
+        "trigger": "FDA / biotech catalyst bet"
+      },
+      {
+        "system": "Manual",
+        "symbol": "UNCY",
+        "dir": "long",
+        "entry_date": "2026-09-16",
+        "entry_price": 4.75,
+        "exit_date": "2026-12-23",
+        "exit_price": 4.3544,
+        "qty": 100.0,
+        "pnl": -39.56,
+        "pct": -8.33,
+        "trigger": "FDA / biotech catalyst bet"
+      },
+      {
+        "system": "Manual",
+        "symbol": "UNCY",
+        "dir": "long",
+        "entry_date": "2026-10-02",
+        "entry_price": 4.1698,
+        "exit_date": "2026-12-23",
+        "exit_price": 4.3544,
+        "qty": 40.0,
+        "pnl": 7.38,
+        "pct": 4.43,
+        "trigger": "FDA / biotech catalyst bet"
+      },
+      {
+        "system": "Manual",
+        "symbol": "F",
+        "dir": "long",
+        "entry_date": "2026-06-30",
+        "entry_price": 13.9078,
+        "exit_date": "2026-12-23",
+        "exit_price": 12.6133,
+        "qty": 100.0,
+        "pnl": -129.45,
+        "pct": -9.31,
+        "trigger": ""
+      },
+      {
+        "system": "Manual",
+        "symbol": "UNCY",
+        "dir": "long",
+        "entry_date": "2026-10-13",
+        "entry_price": 3.685,
+        "exit_date": "2026-12-23",
+        "exit_price": 4.3565,
+        "qty": 100.0,
+        "pnl": 67.15,
+        "pct": 18.22,
+        "trigger": "FDA / biotech catalyst bet"
+      },
+      {
+        "system": "Manual",
+        "symbol": "F270115C00013000",
+        "dir": "short",
+        "entry_date": "2026-11-25",
+        "entry_price": 0.3,
+        "exit_date": "2026-12-23",
+        "exit_price": 0.26,
+        "qty": 1.0,
+        "pnl": 4.0,
+        "pct": 13.33,
+        "trigger": ""
+      },
+      {
+        "system": "Manual",
+        "symbol": "UNCY270219C00010000",
+        "dir": "short",
+        "entry_date": "2026-09-25",
+        "entry_price": 0.35,
+        "exit_date": "2026-12-23",
+        "exit_price": 0.11,
+        "qty": 1.0,
+        "pnl": 24.0,
+        "pct": 68.57,
+        "trigger": "FDA / biotech catalyst bet"
+      },
+      {
+        "system": "Manual",
         "symbol": "F261030C00013000",
         "dir": "short",
         "entry_date": "2026-10-16",
@@ -3564,9 +3721,9 @@
         "entry_date": "2026-06-22",
         "entry_price": 82.9067,
         "qty": 10.0,
-        "current": 71.115,
-        "unreal": -117.92,
-        "unreal_pct": -14.22
+        "current": 71.555,
+        "unreal": -113.52,
+        "unreal_pct": -13.69
       },
       {
         "system": "Manual",
@@ -3575,9 +3732,9 @@
         "entry_date": "2026-06-24",
         "entry_price": 4.3,
         "qty": 100.0,
-        "current": 1.505,
-        "unreal": -279.5,
-        "unreal_pct": -65.0
+        "current": 1.6,
+        "unreal": -270.0,
+        "unreal_pct": -62.79
       },
       {
         "system": "Manual",
@@ -3586,9 +3743,9 @@
         "entry_date": "2026-10-08",
         "entry_price": 2.5377,
         "qty": 100.0,
-        "current": 1.505,
-        "unreal": -103.27,
-        "unreal_pct": -40.69
+        "current": 1.6,
+        "unreal": -93.77,
+        "unreal_pct": -36.95
       },
       {
         "system": "Manual",
@@ -3597,9 +3754,9 @@
         "entry_date": "2026-10-21",
         "entry_price": 1.975,
         "qty": 50.0,
-        "current": 1.515,
-        "unreal": -23.0,
-        "unreal_pct": -23.29
+        "current": 1.6,
+        "unreal": -18.75,
+        "unreal_pct": -18.99
       },
       {
         "system": "Manual",
@@ -3608,9 +3765,9 @@
         "entry_date": "2026-10-21",
         "entry_price": 1.975,
         "qty": 50.0,
-        "current": 1.515,
-        "unreal": -23.0,
-        "unreal_pct": -23.29
+        "current": 1.6,
+        "unreal": -18.75,
+        "unreal_pct": -18.99
       },
       {
         "system": "Manual",
@@ -3619,113 +3776,25 @@
         "entry_date": "2026-12-04",
         "entry_price": 1.3778,
         "qty": 100.0,
-        "current": 1.515,
-        "unreal": 13.72,
-        "unreal_pct": 9.96
-      },
-      {
-        "system": "Manual",
-        "symbol": "UNCY",
-        "dir": "long",
-        "entry_date": "2026-06-24",
-        "entry_price": 7.85,
-        "qty": 19.0,
-        "current": 4.385,
-        "unreal": -65.83,
-        "unreal_pct": -44.14
-      },
-      {
-        "system": "Manual",
-        "symbol": "UNCY",
-        "dir": "long",
-        "entry_date": "2026-06-24",
-        "entry_price": 7.85,
-        "qty": 6.0,
-        "current": 4.385,
-        "unreal": -20.79,
-        "unreal_pct": -44.14
-      },
-      {
-        "system": "Manual",
-        "symbol": "UNCY",
-        "dir": "long",
-        "entry_date": "2026-09-16",
-        "entry_price": 4.75,
-        "qty": 100.0,
-        "current": 4.385,
-        "unreal": -36.5,
-        "unreal_pct": -7.68
-      },
-      {
-        "system": "Manual",
-        "symbol": "UNCY",
-        "dir": "long",
-        "entry_date": "2026-10-02",
-        "entry_price": 4.1698,
-        "qty": 40.0,
-        "current": 4.385,
-        "unreal": 8.61,
-        "unreal_pct": 5.16
-      },
-      {
-        "system": "Manual",
-        "symbol": "UNCY",
-        "dir": "long",
-        "entry_date": "2026-10-13",
-        "entry_price": 3.685,
-        "qty": 100.0,
-        "current": 4.385,
-        "unreal": 70.0,
-        "unreal_pct": 19.0
-      },
-      {
-        "system": "Manual",
-        "symbol": "F",
-        "dir": "long",
-        "entry_date": "2026-06-30",
-        "entry_price": 13.9078,
-        "qty": 100.0,
-        "current": 12.555,
-        "unreal": -135.28,
-        "unreal_pct": -9.73
-      },
-      {
-        "system": "Manual",
-        "symbol": "UNCY270219C00010000",
-        "dir": "short",
-        "entry_date": "2026-09-25",
-        "entry_price": 0.35,
-        "qty": 1.0,
-        "current": 0.2,
-        "unreal": 15.0,
-        "unreal_pct": 42.86
-      },
-      {
-        "system": "Manual",
-        "symbol": "F270115C00013000",
-        "dir": "short",
-        "entry_date": "2026-11-25",
-        "entry_price": 0.3,
-        "qty": 1.0,
-        "current": 0.285,
-        "unreal": 1.5,
-        "unreal_pct": 5.0
+        "current": 1.6,
+        "unreal": 22.22,
+        "unreal_pct": 16.13
       }
     ],
     "totals": {
-      "closed_count": 44,
-      "wins": 17,
-      "losses": 27,
-      "win_rate": 38.6,
-      "realized_pnl": -1323.97,
+      "closed_count": 52,
+      "wins": 21,
+      "losses": 31,
+      "win_rate": 40.4,
+      "realized_pnl": -1477.84,
       "avg_pct": -0.25,
-      "open_count": 14,
-      "unrealized_pnl": -696.26,
-      "net_pnl": -2020.23,
+      "open_count": 6,
+      "unrealized_pnl": -492.57,
+      "net_pnl": -1970.41,
       "excluded_pnl": -2429.0,
       "excluded_count": 3,
       "excluded_note": "CRM April 0DTE calls \u2014 the retired/abandoned 0DTE strategy",
-      "net_incl_excluded": -4449.23
+      "net_incl_excluded": -4399.41
     },
     "excluded": [
       {
@@ -3774,18 +3843,18 @@
       "symbol": "UNCY",
       "qty": 35,
       "cost": 7.25,
-      "current": 4.385,
-      "unreal": -100.28,
-      "unreal_pct": -39.52,
+      "current": 4.445,
+      "unreal": -98.17,
+      "unreal_pct": -38.69,
       "note": "FDA/biotech bet - holding for approval re-rate"
     },
     {
       "symbol": "NXB",
       "qty": 3,
       "cost": 2.24,
-      "current": 0.561,
-      "unreal": -5.04,
-      "unreal_pct": -74.96,
+      "current": 0.4683,
+      "unreal": -5.32,
+      "unreal_pct": -79.09,
       "note": "MarineMax partnership flyer (bubble-gum money)"
     }
   ],
