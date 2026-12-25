@@ -88,545 +88,496 @@
     ],
     "openPositions": [
       {
-        "symbol": "F",
-        "assetClass": "us_equity",
-        "qty": 100.0,
-        "side": "long",
-        "avgEntry": 13.9078,
-        "current": 12.3105,
-        "costBasis": 1390.78,
-        "marketValue": 1231.05,
-        "overallPnl": -159.73,
-        "overallPct": -11.48,
-        "todayPnl": 14.05,
-        "todayPct": 1.15
-      },
-      {
-        "symbol": "UNCY",
-        "assetClass": "us_equity",
-        "qty": 265.0,
-        "side": "long",
-        "avgEntry": 4.553,
-        "current": 3.9919,
-        "costBasis": 1206.54,
-        "marketValue": 1057.85,
-        "overallPnl": -148.69,
-        "overallPct": -12.32,
-        "todayPnl": 11.1,
-        "todayPct": 1.06
-      },
-      {
         "symbol": "GLDM",
         "assetClass": "us_equity",
         "qty": 10.0,
         "side": "long",
         "avgEntry": 82.9067,
-        "current": 72.2235,
+        "current": 71.79,
         "costBasis": 829.07,
-        "marketValue": 722.24,
-        "overallPnl": -106.83,
-        "overallPct": -12.89,
-        "todayPnl": 15.34,
-        "todayPct": 2.17
+        "marketValue": 717.9,
+        "overallPnl": -111.17,
+        "overallPct": -13.41,
+        "todayPnl": 0.0,
+        "todayPct": 0.0
       },
       {
         "symbol": "HIVE",
         "assetClass": "us_equity",
-        "qty": 300.0,
+        "qty": 400.0,
         "side": "long",
-        "avgEntry": 2.9376,
-        "current": 1.34,
-        "costBasis": 881.27,
-        "marketValue": 402.0,
-        "overallPnl": -479.27,
-        "overallPct": -54.38,
-        "todayPnl": 21.0,
-        "todayPct": 5.51
-      },
-      {
-        "symbol": "F270115C00013000",
-        "assetClass": "us_option",
-        "qty": -1.0,
-        "side": "short",
-        "avgEntry": 0.3,
-        "current": 0.33,
-        "costBasis": -30.0,
-        "marketValue": -33.0,
-        "overallPnl": -3.0,
-        "overallPct": -10.0,
-        "todayPnl": -5.0,
-        "todayPct": -17.86
-      },
-      {
-        "symbol": "UNCY270219C00010000",
-        "assetClass": "us_option",
-        "qty": -1.0,
-        "side": "short",
-        "avgEntry": 0.35,
-        "current": 0.15,
-        "costBasis": -35.0,
-        "marketValue": -15.0,
-        "overallPnl": 20.0,
-        "overallPct": 57.14,
-        "todayPnl": -3.0,
-        "todayPct": -25.0
+        "avgEntry": 2.5476,
+        "current": 1.69,
+        "costBasis": 1019.05,
+        "marketValue": 676.0,
+        "overallPnl": -343.05,
+        "overallPct": -33.66,
+        "todayPnl": 0.0,
+        "todayPct": 0.0
       }
     ],
-    "equity": 3427.35,
-    "lastEquity": 3373.86,
-    "cash": 62.21,
-    "todayPnl": 53.49,
-    "todayPct": 1.59,
-    "totalOpenPnl": -877.52,
-    "totalDeposited": 5050.0,
+    "equity": 1443.9,
+    "lastEquity": 1443.9,
+    "cash": 50.0,
+    "todayPnl": 0.0,
+    "todayPct": 0.0,
+    "totalOpenPnl": -454.22,
+    "totalDeposited": 2782.21,
     "equityHistory": [
-      {
-        "date": "2026-08-28",
-        "equity": 3189.42,
-        "depositedToDate": 3900.0,
-        "tradingPnl": 0.0,
-        "adjEquity": 3189.42
-      },
-      {
-        "date": "2026-08-29",
-        "equity": 3113.35,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -76.07,
-        "adjEquity": 3113.35
-      },
-      {
-        "date": "2026-09-01",
-        "equity": 2982.32,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -207.1,
-        "adjEquity": 2982.32
-      },
-      {
-        "date": "2026-09-02",
-        "equity": 2987.37,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -202.05,
-        "adjEquity": 2987.37
-      },
-      {
-        "date": "2026-09-03",
-        "equity": 3086.87,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -102.55,
-        "adjEquity": 3086.87
-      },
-      {
-        "date": "2026-09-04",
-        "equity": 3058.92,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -130.5,
-        "adjEquity": 3058.92
-      },
-      {
-        "date": "2026-09-05",
-        "equity": 3041.52,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -147.9,
-        "adjEquity": 3041.52
-      },
-      {
-        "date": "2026-09-09",
-        "equity": 3062.27,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -127.15,
-        "adjEquity": 3062.27
-      },
-      {
-        "date": "2026-09-10",
-        "equity": 3072.52,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -116.9,
-        "adjEquity": 3072.52
-      },
-      {
-        "date": "2026-09-11",
-        "equity": 3002.07,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -187.35,
-        "adjEquity": 3002.07
-      },
-      {
-        "date": "2026-09-12",
-        "equity": 3174.47,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -14.95,
-        "adjEquity": 3174.47
-      },
-      {
-        "date": "2026-09-15",
-        "equity": 2912.27,
-        "depositedToDate": 3900.0,
-        "tradingPnl": -277.15,
-        "adjEquity": 2912.27
-      },
-      {
-        "date": "2026-09-16",
-        "equity": 2991.97,
-        "depositedToDate": 4400.0,
-        "tradingPnl": -697.45,
-        "adjEquity": 2491.97
-      },
-      {
-        "date": "2026-09-17",
-        "equity": 3453.01,
-        "depositedToDate": 4400.0,
-        "tradingPnl": -236.41,
-        "adjEquity": 2953.01
-      },
-      {
-        "date": "2026-09-18",
-        "equity": 3457.96,
-        "depositedToDate": 4400.0,
-        "tradingPnl": -231.46,
-        "adjEquity": 2957.96
-      },
-      {
-        "date": "2026-09-19",
-        "equity": 3388.11,
-        "depositedToDate": 4400.0,
-        "tradingPnl": -301.31,
-        "adjEquity": 2888.11
-      },
-      {
-        "date": "2026-09-22",
-        "equity": 3458.06,
-        "depositedToDate": 4400.0,
-        "tradingPnl": -231.36,
-        "adjEquity": 2958.06
-      },
-      {
-        "date": "2026-09-23",
-        "equity": 3460.33,
-        "depositedToDate": 4400.0,
-        "tradingPnl": -229.09,
-        "adjEquity": 2960.33
-      },
-      {
-        "date": "2026-09-24",
-        "equity": 3392.78,
-        "depositedToDate": 4400.0,
-        "tradingPnl": -296.64,
-        "adjEquity": 2892.78
-      },
       {
         "date": "2026-09-25",
         "equity": 3349.48,
         "depositedToDate": 4400.0,
-        "tradingPnl": -339.94,
-        "adjEquity": 2849.48
+        "tradingPnl": 0.0,
+        "adjEquity": 3349.48
       },
       {
         "date": "2026-09-26",
         "equity": 3335.73,
         "depositedToDate": 4400.0,
-        "tradingPnl": -353.69,
-        "adjEquity": 2835.73
+        "tradingPnl": -13.75,
+        "adjEquity": 3335.73
       },
       {
         "date": "2026-09-29",
         "equity": 3255.55,
         "depositedToDate": 4400.0,
-        "tradingPnl": -433.87,
-        "adjEquity": 2755.55
+        "tradingPnl": -93.93,
+        "adjEquity": 3255.55
       },
       {
         "date": "2026-09-30",
         "equity": 3244.1,
         "depositedToDate": 4400.0,
-        "tradingPnl": -445.32,
-        "adjEquity": 2744.1
+        "tradingPnl": -105.38,
+        "adjEquity": 3244.1
       },
       {
         "date": "2026-10-01",
         "equity": 3227.63,
         "depositedToDate": 4400.0,
-        "tradingPnl": -461.79,
-        "adjEquity": 2727.63
+        "tradingPnl": -121.85,
+        "adjEquity": 3227.63
       },
       {
         "date": "2026-10-02",
         "equity": 3231.8,
         "depositedToDate": 4400.0,
-        "tradingPnl": -457.62,
-        "adjEquity": 2731.8
+        "tradingPnl": -117.68,
+        "adjEquity": 3231.8
       },
       {
         "date": "2026-10-03",
         "equity": 3175.45,
         "depositedToDate": 4400.0,
-        "tradingPnl": -513.97,
-        "adjEquity": 2675.45
+        "tradingPnl": -174.03,
+        "adjEquity": 3175.45
       },
       {
         "date": "2026-10-06",
         "equity": 3166.5,
         "depositedToDate": 4400.0,
-        "tradingPnl": -522.92,
-        "adjEquity": 2666.5
+        "tradingPnl": -182.98,
+        "adjEquity": 3166.5
       },
       {
         "date": "2026-10-07",
         "equity": 3191.6,
         "depositedToDate": 4400.0,
-        "tradingPnl": -497.82,
-        "adjEquity": 2691.6
+        "tradingPnl": -157.88,
+        "adjEquity": 3191.6
       },
       {
         "date": "2026-10-08",
         "equity": 3138.95,
         "depositedToDate": 4500.0,
-        "tradingPnl": -650.47,
-        "adjEquity": 2538.95
+        "tradingPnl": -310.53,
+        "adjEquity": 3038.95
       },
       {
         "date": "2026-10-09",
         "equity": 3223.12,
         "depositedToDate": 4500.0,
-        "tradingPnl": -566.3,
-        "adjEquity": 2623.12
+        "tradingPnl": -226.36,
+        "adjEquity": 3123.12
       },
       {
         "date": "2026-10-10",
         "equity": 3222.42,
         "depositedToDate": 4500.0,
-        "tradingPnl": -567.0,
-        "adjEquity": 2622.42
+        "tradingPnl": -227.06,
+        "adjEquity": 3122.42
       },
       {
         "date": "2026-10-13",
         "equity": 3170.32,
         "depositedToDate": 4850.0,
-        "tradingPnl": -969.1,
-        "adjEquity": 2220.32
+        "tradingPnl": -629.16,
+        "adjEquity": 2720.32
       },
       {
         "date": "2026-10-14",
         "equity": 3474.91,
         "depositedToDate": 4850.0,
-        "tradingPnl": -664.51,
-        "adjEquity": 2524.91
+        "tradingPnl": -324.57,
+        "adjEquity": 3024.91
       },
       {
         "date": "2026-10-15",
         "equity": 3436.66,
         "depositedToDate": 4850.0,
-        "tradingPnl": -702.76,
-        "adjEquity": 2486.66
+        "tradingPnl": -362.82,
+        "adjEquity": 2986.66
       },
       {
         "date": "2026-10-16",
         "equity": 3446.11,
         "depositedToDate": 4850.0,
-        "tradingPnl": -693.31,
-        "adjEquity": 2496.11
+        "tradingPnl": -353.37,
+        "adjEquity": 2996.11
       },
       {
         "date": "2026-10-17",
         "equity": 3344.79,
         "depositedToDate": 4850.0,
-        "tradingPnl": -794.63,
-        "adjEquity": 2394.79
+        "tradingPnl": -454.69,
+        "adjEquity": 2894.79
       },
       {
         "date": "2026-10-20",
         "equity": 3357.34,
         "depositedToDate": 4850.0,
-        "tradingPnl": -782.08,
-        "adjEquity": 2407.34
+        "tradingPnl": -442.14,
+        "adjEquity": 2907.34
       },
       {
         "date": "2026-10-21",
         "equity": 3424.59,
         "depositedToDate": 5050.0,
-        "tradingPnl": -914.83,
-        "adjEquity": 2274.59
+        "tradingPnl": -574.89,
+        "adjEquity": 2774.59
       },
       {
         "date": "2026-10-22",
         "equity": 3640.73,
         "depositedToDate": 5050.0,
-        "tradingPnl": -698.69,
-        "adjEquity": 2490.73
+        "tradingPnl": -358.75,
+        "adjEquity": 2990.73
       },
       {
         "date": "2026-10-23",
         "equity": 3618.98,
         "depositedToDate": 5050.0,
-        "tradingPnl": -720.44,
-        "adjEquity": 2468.98
+        "tradingPnl": -380.5,
+        "adjEquity": 2968.98
       },
       {
         "date": "2026-10-24",
         "equity": 3564.43,
         "depositedToDate": 5050.0,
-        "tradingPnl": -774.99,
-        "adjEquity": 2414.43
+        "tradingPnl": -435.05,
+        "adjEquity": 2914.43
       },
       {
         "date": "2026-10-27",
         "equity": 3474.78,
         "depositedToDate": 5050.0,
-        "tradingPnl": -864.64,
-        "adjEquity": 2324.78
+        "tradingPnl": -524.7,
+        "adjEquity": 2824.78
       },
       {
         "date": "2026-10-28",
         "equity": 3540.13,
         "depositedToDate": 5050.0,
-        "tradingPnl": -799.29,
-        "adjEquity": 2390.13
+        "tradingPnl": -459.35,
+        "adjEquity": 2890.13
       },
       {
         "date": "2026-10-29",
         "equity": 3633.68,
         "depositedToDate": 5050.0,
-        "tradingPnl": -705.74,
-        "adjEquity": 2483.68
+        "tradingPnl": -365.8,
+        "adjEquity": 2983.68
       },
       {
         "date": "2026-10-30",
         "equity": 3668.53,
         "depositedToDate": 5050.0,
-        "tradingPnl": -670.89,
-        "adjEquity": 2518.53
+        "tradingPnl": -330.95,
+        "adjEquity": 3018.53
       },
       {
         "date": "2026-10-31",
         "equity": 3564.68,
         "depositedToDate": 5050.0,
-        "tradingPnl": -774.74,
-        "adjEquity": 2414.68
+        "tradingPnl": -434.8,
+        "adjEquity": 2914.68
       },
       {
         "date": "2026-11-03",
         "equity": 3485.43,
         "depositedToDate": 5050.0,
-        "tradingPnl": -853.99,
-        "adjEquity": 2335.43
+        "tradingPnl": -514.05,
+        "adjEquity": 2835.43
       },
       {
         "date": "2026-11-04",
         "equity": 3507.93,
         "depositedToDate": 5050.0,
-        "tradingPnl": -831.49,
-        "adjEquity": 2357.93
+        "tradingPnl": -491.55,
+        "adjEquity": 2857.93
       },
       {
         "date": "2026-11-05",
         "equity": 3617.83,
         "depositedToDate": 5050.0,
-        "tradingPnl": -721.59,
-        "adjEquity": 2467.83
+        "tradingPnl": -381.65,
+        "adjEquity": 2967.83
       },
       {
         "date": "2026-11-06",
         "equity": 3482.08,
         "depositedToDate": 5050.0,
-        "tradingPnl": -857.34,
-        "adjEquity": 2332.08
+        "tradingPnl": -517.4,
+        "adjEquity": 2832.08
       },
       {
         "date": "2026-11-07",
         "equity": 3528.13,
         "depositedToDate": 5050.0,
-        "tradingPnl": -811.29,
-        "adjEquity": 2378.13
+        "tradingPnl": -471.35,
+        "adjEquity": 2878.13
       },
       {
         "date": "2026-11-10",
         "equity": 3599.88,
         "depositedToDate": 5050.0,
-        "tradingPnl": -739.54,
-        "adjEquity": 2449.88
+        "tradingPnl": -399.6,
+        "adjEquity": 2949.88
       },
       {
         "date": "2026-11-11",
         "equity": 3516.68,
         "depositedToDate": 5050.0,
-        "tradingPnl": -822.74,
-        "adjEquity": 2366.68
+        "tradingPnl": -482.8,
+        "adjEquity": 2866.68
       },
       {
         "date": "2026-11-12",
         "equity": 3545.08,
         "depositedToDate": 5050.0,
-        "tradingPnl": -794.34,
-        "adjEquity": 2395.08
+        "tradingPnl": -454.4,
+        "adjEquity": 2895.08
       },
       {
         "date": "2026-11-13",
         "equity": 3420.88,
         "depositedToDate": 5050.0,
-        "tradingPnl": -918.54,
-        "adjEquity": 2270.88
+        "tradingPnl": -578.6,
+        "adjEquity": 2770.88
       },
       {
         "date": "2026-11-14",
         "equity": 3375.03,
         "depositedToDate": 5050.0,
-        "tradingPnl": -964.39,
-        "adjEquity": 2225.03
+        "tradingPnl": -624.45,
+        "adjEquity": 2725.03
       },
       {
         "date": "2026-11-17",
         "equity": 3342.38,
         "depositedToDate": 5050.0,
-        "tradingPnl": -997.04,
-        "adjEquity": 2192.38
+        "tradingPnl": -657.1,
+        "adjEquity": 2692.38
       },
       {
         "date": "2026-11-18",
         "equity": 3309.78,
         "depositedToDate": 5050.0,
-        "tradingPnl": -1029.64,
-        "adjEquity": 2159.78
+        "tradingPnl": -689.7,
+        "adjEquity": 2659.78
       },
       {
         "date": "2026-11-19",
         "equity": 3238.93,
         "depositedToDate": 5050.0,
-        "tradingPnl": -1100.49,
-        "adjEquity": 2088.93
+        "tradingPnl": -760.55,
+        "adjEquity": 2588.93
       },
       {
         "date": "2026-11-20",
         "equity": 3193.13,
         "depositedToDate": 5050.0,
-        "tradingPnl": -1146.29,
-        "adjEquity": 2043.13
+        "tradingPnl": -806.35,
+        "adjEquity": 2543.13
       },
       {
         "date": "2026-11-21",
         "equity": 3053.63,
         "depositedToDate": 5050.0,
-        "tradingPnl": -1285.79,
-        "adjEquity": 1903.63
+        "tradingPnl": -945.85,
+        "adjEquity": 2403.63
       },
       {
         "date": "2026-11-24",
         "equity": 3247.63,
         "depositedToDate": 5050.0,
-        "tradingPnl": -1091.79,
-        "adjEquity": 2097.63
+        "tradingPnl": -751.85,
+        "adjEquity": 2597.63
       },
       {
         "date": "2026-11-25",
         "equity": 3282.58,
         "depositedToDate": 5050.0,
-        "tradingPnl": -1056.84,
-        "adjEquity": 2132.58
+        "tradingPnl": -716.9,
+        "adjEquity": 2632.58
       },
       {
         "date": "2026-11-26",
         "equity": 3373.86,
         "depositedToDate": 5050.0,
-        "tradingPnl": -965.56,
-        "adjEquity": 2223.86
+        "tradingPnl": -625.62,
+        "adjEquity": 2723.86
+      },
+      {
+        "date": "2026-11-27",
+        "equity": 3422.21,
+        "depositedToDate": 5050.0,
+        "tradingPnl": -577.27,
+        "adjEquity": 2772.21
+      },
+      {
+        "date": "2026-12-01",
+        "equity": 3460.86,
+        "depositedToDate": 5050.0,
+        "tradingPnl": -538.62,
+        "adjEquity": 2810.86
+      },
+      {
+        "date": "2026-12-02",
+        "equity": 3556.11,
+        "depositedToDate": 5050.0,
+        "tradingPnl": -443.37,
+        "adjEquity": 2906.11
+      },
+      {
+        "date": "2026-12-03",
+        "equity": 3548.31,
+        "depositedToDate": 5050.0,
+        "tradingPnl": -451.17,
+        "adjEquity": 2898.31
+      },
+      {
+        "date": "2026-12-04",
+        "equity": 3557.49,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -506.99,
+        "adjEquity": 2842.49
+      },
+      {
+        "date": "2026-12-05",
+        "equity": 3611.52,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -452.96,
+        "adjEquity": 2896.52
+      },
+      {
+        "date": "2026-12-08",
+        "equity": 3516.92,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -547.56,
+        "adjEquity": 2801.92
+      },
+      {
+        "date": "2026-12-09",
+        "equity": 3424.07,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -640.41,
+        "adjEquity": 2709.07
+      },
+      {
+        "date": "2026-12-10",
+        "equity": 3506.82,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -557.66,
+        "adjEquity": 2791.82
+      },
+      {
+        "date": "2026-12-11",
+        "equity": 3407.97,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -656.51,
+        "adjEquity": 2692.97
+      },
+      {
+        "date": "2026-12-12",
+        "equity": 3419.37,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -645.11,
+        "adjEquity": 2704.37
+      },
+      {
+        "date": "2026-12-15",
+        "equity": 3430.57,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -633.91,
+        "adjEquity": 2715.57
+      },
+      {
+        "date": "2026-12-16",
+        "equity": 3502.92,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -561.56,
+        "adjEquity": 2787.92
+      },
+      {
+        "date": "2026-12-17",
+        "equity": 3547.82,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -516.66,
+        "adjEquity": 2832.82
+      },
+      {
+        "date": "2026-12-18",
+        "equity": 3619.47,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -445.01,
+        "adjEquity": 2904.47
+      },
+      {
+        "date": "2026-12-19",
+        "equity": 3646.57,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -417.91,
+        "adjEquity": 2931.57
+      },
+      {
+        "date": "2026-12-22",
+        "equity": 3689.77,
+        "depositedToDate": 5115.0,
+        "tradingPnl": -374.71,
+        "adjEquity": 2974.77
+      },
+      {
+        "date": "2026-12-23",
+        "equity": 3700.57,
+        "depositedToDate": 5165.0,
+        "tradingPnl": -413.91,
+        "adjEquity": 2935.57
+      },
+      {
+        "date": "2026-12-24",
+        "equity": 3784.39,
+        "depositedToDate": 2782.21,
+        "tradingPnl": 2052.7,
+        "adjEquity": 5402.18
+      },
+      {
+        "date": "2026-12-24",
+        "equity": 1443.9,
+        "depositedToDate": 2782.21,
+        "tradingPnl": -287.79,
+        "adjEquity": 3061.69
       }
     ],
     "deposits": [
@@ -657,27 +608,29 @@
       {
         "date": "2026-10-21",
         "amount": 200.0
+      },
+      {
+        "date": "2026-12-04",
+        "amount": 65.0
+      },
+      {
+        "date": "2026-12-23",
+        "amount": 50.0
+      },
+      {
+        "date": "2026-12-24",
+        "amount": -2382.79
       }
     ],
     "monthly": [
       {
-        "month": "2026-08",
-        "label": "Aug 2026",
-        "startEquity": 3189.42,
-        "endEquity": 3113.35,
-        "deposits": 0.0,
-        "tradingUsd": -76.07,
-        "tradingPct": -2.39,
-        "mtd": false
-      },
-      {
         "month": "2026-09",
         "label": "Sep 2026",
-        "startEquity": 3113.35,
+        "startEquity": 2849.48,
         "endEquity": 3244.1,
         "deposits": 500.0,
-        "tradingUsd": -369.25,
-        "tradingPct": -10.22,
+        "tradingUsd": -105.38,
+        "tradingPct": -3.15,
         "mtd": false
       },
       {
@@ -694,10 +647,20 @@
         "month": "2026-11",
         "label": "Nov 2026",
         "startEquity": 3564.68,
-        "endEquity": 3373.86,
+        "endEquity": 3422.21,
         "deposits": 0.0,
-        "tradingUsd": -190.82,
-        "tradingPct": -5.35,
+        "tradingUsd": -142.47,
+        "tradingPct": -4.0,
+        "mtd": false
+      },
+      {
+        "month": "2026-12",
+        "label": "Dec 2026",
+        "startEquity": 3422.21,
+        "endEquity": 1443.9,
+        "deposits": -2267.79,
+        "tradingUsd": 289.48,
+        "tradingPct": 8.46,
         "mtd": true
       }
     ],
@@ -717,8 +680,8 @@
         "pnlPct": 100.0
       }
     ],
-    "tradingPnl": -965.56,
-    "tradingPct": -22.25
+    "tradingPnl": -287.79,
+    "tradingPct": -16.62
   },
   "robinhood": {
     "startDate": "2026-06-22",
@@ -3866,5 +3829,5 @@
       "note": "MarineMax partnership flyer (bubble-gum money)"
     }
   ],
-  "generatedAt": "2026-11-26"
+  "generatedAt": "2026-12-24"
 }
